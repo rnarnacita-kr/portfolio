@@ -26,7 +26,7 @@
      "ai": ["Claude Code", "DuckDB", "Vercel"], "url": "https://my-analytics-grant-w7.vercel.app/index.html", "img": "img/w7.PNG"},
     {"week": 8, "title": "국고보조금 보고서 작성 및 메일 발송 자동화", "line": "국고보조금 분석 결과를 경영진용 요약 PDF와 실무 담당자용 상세 PDF·Excel로 자동 생성하고, 데이터 적재부터 분석·검증·보고서 작성·Gmail 발송까지 하나의 명령으로 연결한 업무 자동화 시스템입니다.",
      "judgment": "경영진에게는 의사결정에 필요한 결론과 핵심 숫자를, 실무 담당자에게는 사업별 위험과 구체적인 조치사항을 제공하도록 화면과 보고서를 구분했다. 자동화 과정에서 잘못된 숫자가 그대로 보고되는 것을 방지하기 위해 원천 데이터와 독립적으로 대조하고, 불일치 시 발송을 차단하도록 설계했다. 동일 보고기간의 중복 발송도 방지했다.",
-     "ai": ["Claude Code", "Python", "DuckDB", "Gmail SMTP", "Vercel"], "url": "https://my-analytics-grant-w8-hf5ncpijl-moveloxin.vercel.app/report.html", "img": "img/w8.PNG"}
+     "ai": ["Claude Code", "Python", "DuckDB", "Gmail SMTP", "Vercel"], "url": "https://my-analytics-grant-w8.vercel.app/", "img": "img/w8.PNG"}
   ],
   "proposal": null
 }
