@@ -11,7 +11,7 @@
      "ai": ["Claude Code", "Gemini"], "url": "https://my-classifier-sage.vercel.app/", "img": "img/W2.PNG"},
     {"week": 3, "title": "근태관리 데이터 정리기 — 빈 폴더에서", "line": "근태관리 엑셀을 끌어다 놓으면 출퇴근 기록, 근무시간, 조직명, 근태판정의 오류를 진단합니다. 사용자가 처방을 결정하면 정리본과 변경 기록이 나옵니다. 파일은 브라우저를 떠나지 않습니다.",
      "judgment": "내 판단 — 실제 근태자료에는 정상적인 인사발령, 부서 이동, 연차, 휴일근무 등이 포함되어 있어 단순히 다른 값이라고 오류로 판단할 수 없다. 진단에서 발견된 오류 중 자동으로 수정할 항목과 사람이 확인해야 할 항목을 구분하고, 근무시간과 근태판정이 일치하지 않는 자료는 임의로 수정하지 않고 확인 대상으로 표시했다.",
-     "ai": ["Claude Code"], "url": "https://my-cleaner-delta.vercel.app/", "img": "img/W3.PNG"},
+     "ai": ["Claude Code"], "url": "https://my-cleaner-delta.vercel.app/", "img": "img/w3.PNG"},
     {"week": 4, "title": "쇼핑몰 매출 정산 검증", "line": "쇼핑몰 주문 · 출고 · 정산 엑셀을 넣으면 예상 정산액과 실제 입금액이 다른 거래와 월별 수수료 차액이 SQL과 함께 나옵니다. 틀린 값은 CSV · 엑셀로 받습니다. 파일은 브라우저를 떠나지 않습니다",
      "judgment": "불일치 2,124건이 중복 조인이나 반올림 때문이 아님을 확인했다, 77.6%의 원인(수수료 변경 vs 추가 공제)은 데이터로 가릴 수 없어 짐작하지 않고 «확인 안 된 것»으로 남겼다",
      "ai": ["Claude Code", "Gemini", "DuckDB-WASM"], "url": "https://my-app-two-sable-48.vercel.app", "img": "img/W4.PNG"},
@@ -20,7 +20,13 @@
      "ai": [], "url": "https://my-metrics-tawny.vercel.app/", "img": "img/W5.PNG"},
     {"week": 6, "title": "국고보조금 회계·재무 분석 대시보드", "line": "국고보조금의 사업별 집행·재원·회계처리·정산 리스크를 핵심 재무 KPI 10개로 분석하고, 변화 판정·기여도 분석·회계 실험 5건 및 독립 검증을 구현한 재무 분석 대시보드.",
      "judgment": "기존 운영 중심 지표를 회계·재무 목적에 맞는 핵심 KPI 10개로 재설계하고, 지표별 특성에 따라 변화 판정과 기여도 분석 기준을 결정하였다. AI의 분석 결과는 독립 검증과 정답 대조를 통해 신뢰성을 확보하도록 하였다.",
-     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-grant-site.vercel.app/", "img": "img/w6.png"}
+     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-grant-site.vercel.app/", "img": "img/w6.png"},
+    {"week": 7, "title": "국고보조금 집행 전망과 대응 관리", "line": "사업별 협약 종료 시점의 미집행액과 초과집행 위험을 예측하고, 집행 일정과 사업비 변경에 따른 영향을 분석합니다. 주간 리뷰에서는 사전에 등록한 성공 기준으로 대응 결과를 평가하고 AI 제안 중 실행할 방안을 선택할 수 있습니다.",
+     "judgment": "국고보조금은 집행률을 무조건 100%로 맞추는 것보다 집행의 적정성과 불인정 위험을 관리하는 것이 중요하다고 판단했다. 지원금 추가 활용액과 회사 부담 예방액을 구분하고, 미승인 사업비 변경과 기간 연장은 조건부 전망에만 반영했다. 또한 대응 결과를 사후에 유리하게 해석하지 않도록 성공 기준을 사전에 등록하고 검증하도록 설계했다.",
+     "ai": ["Claude Code", "DuckDB", "Vercel"], "url": "https://my-analytics-grant-w7.vercel.app/index.html", "img": "img/w7.PNG"},
+    {"week": 8, "title": "국고보조금 보고서 작성 및 메일 발송 자동화", "line": "국고보조금 분석 결과를 경영진용 요약 PDF와 실무 담당자용 상세 PDF·Excel로 자동 생성하고, 데이터 적재부터 분석·검증·보고서 작성·Gmail 발송까지 하나의 명령으로 연결한 업무 자동화 시스템입니다.",
+     "judgment": "경영진에게는 의사결정에 필요한 결론과 핵심 숫자를, 실무 담당자에게는 사업별 위험과 구체적인 조치사항을 제공하도록 화면과 보고서를 구분했다. 자동화 과정에서 잘못된 숫자가 그대로 보고되는 것을 방지하기 위해 원천 데이터와 독립적으로 대조하고, 불일치 시 발송을 차단하도록 설계했다. 동일 보고기간의 중복 발송도 방지했다.",
+     "ai": ["Claude Code", "Python", "DuckDB", "Gmail SMTP", "Vercel"], "url": "https://my-analytics-grant-w8-hf5ncpijl-moveloxin.vercel.app/report.html", "img": "img/w8.PNG"}
   ],
   "proposal": null
 }
