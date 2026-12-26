@@ -25,15 +25,6 @@
       <article class="card empty"><div class="noimg">${i + 1}주</div>
         <div class="body"><h3>아직</h3><p class="line muted">이 주가 끝나면 한 칸을 채웁니다</p></div></article>`).join("");
 
-    const p = P.proposal;
-    if (p) {
-      $("#proposal").hidden = false;
-      $("#p-title").textContent = p.title;
-      $("#p-ask").textContent = p.ask;
-      $("#p-evidence").innerHTML = p.evidence.map(x => `<li>${esc(x)}</li>`).join("");
-      $("#p-wrong").innerHTML = p.if_wrong.map(x => `<li>${esc(x)}</li>`).join("");
-      $("#p-dont").textContent = p.dont;
-    }
     document.body.dataset.ready = "1";
   });
 })();

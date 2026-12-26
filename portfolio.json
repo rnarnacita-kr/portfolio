@@ -30,6 +30,5 @@
     {"week": 9, "title": "같이 해요, 결산의 숲", "line": "결산 업무의 선행조건과 담당자별 업무량을 고려해 업무를 자동 배정하고, 계정별 대사부터 외부감사 준비까지 진행 상황을 관리하는 협업 시스템입니다.",
      "judgment": "결산 업무를 단순히 건수로 나누면 난이도에 따라 업무가 편중될 수 있어 업무량과 선행조건을 고려해 배정했다. 원장이 변경되면 기존 확인 금액과 비교해 달라진 항목만 다시 검토하도록 했다.",
      "ai": ["Claude Code", "Python", "Streamlit", "SQLite"], "url": "https://closing-forest.streamlit.app/", "img": "img/w9.PNG"}
-  ],
-  "proposal": null
+  ]
 }
