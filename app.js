@@ -29,13 +29,11 @@
     if (p) {
       $("#proposal").hidden = false;
       $("#p-title").textContent = p.title;
-      $("#p-cause").textContent = p.cause;
       $("#p-ask").textContent = p.ask;
       $("#p-evidence").innerHTML = p.evidence.map(x => `<li>${esc(x)}</li>`).join("");
       $("#p-wrong").innerHTML = p.if_wrong.map(x => `<li>${esc(x)}</li>`).join("");
       $("#p-dont").textContent = p.dont;
     }
     document.body.dataset.ready = "1";
-    if (p && location.hash === "#proposal") $("#proposal").scrollIntoView();  // 주소로 바로 들어와도 제안으로 간다
   });
 })();
