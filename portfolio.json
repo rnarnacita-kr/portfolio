@@ -26,7 +26,17 @@
      "ai": ["Claude Code", "DuckDB", "Vercel"], "url": "https://my-analytics-grant-w7.vercel.app/index.html", "img": "img/w7.PNG"},
     {"week": 8, "title": "국고보조금 보고서 작성 및 메일 발송 자동화", "line": "국고보조금 분석 결과를 경영진용 요약 PDF와 실무 담당자용 상세 PDF·Excel로 자동 생성하고, 데이터 적재부터 분석·검증·보고서 작성·Gmail 발송까지 하나의 명령으로 연결한 업무 자동화 시스템입니다.",
      "judgment": "경영진에게는 의사결정에 필요한 결론과 핵심 숫자를, 실무 담당자에게는 사업별 위험과 구체적인 조치사항을 제공하도록 화면과 보고서를 구분했다. 자동화 과정에서 잘못된 숫자가 그대로 보고되는 것을 방지하기 위해 원천 데이터와 독립적으로 대조하고, 불일치 시 발송을 차단하도록 설계했다. 동일 보고기간의 중복 발송도 방지했다.",
-     "ai": ["Claude Code", "Python", "DuckDB", "Gmail SMTP", "Vercel"], "url": "https://my-analytics-grant-w8.vercel.app/", "img": "img/w8.PNG"}
+     "ai": ["Claude Code", "Python", "DuckDB", "Gmail SMTP", "Vercel"], "url": "https://my-analytics-grant-w8.vercel.app/", "img": "img/w8.PNG"},
+    {"week": 9, "title": "같이 해요, 결산의 숲", "line": "결산 업무의 선행조건과 담당자별 업무량을 고려해 업무를 자동 배정하고, 계정별 대사부터 외부감사 준비까지 진행 상황을 관리하는 협업 시스템입니다.",
+     "judgment": "결산 업무를 단순히 건수로 나누면 난이도에 따라 업무가 편중될 수 있어 업무량과 선행조건을 고려해 배정했다. 원장이 변경되면 기존 확인 금액과 비교해 달라진 항목만 다시 검토하도록 했다.",
+     "ai": ["Claude Code", "Python", "Streamlit", "SQLite"], "url": "https://closing-forest.streamlit.app/", "img": "img/w9.PNG"}
   ],
-  "proposal": null
+  "proposal": {
+    "title": "결산 업무 통합 관리 시스템 시범 도입",
+    "cause": "결산 업무가 특정 담당자에게 집중되고, 선행업무의 진행 상황과 원장 변경 사항을 개별적으로 확인해야 해 업무 누락과 중복 검토가 발생할 수 있습니다.",
+    "ask": "경영진께서는 2026년 회계 결산 기간에 회계팀을 대상으로 결산의 숲을 시범 운영하는 것을 승인해 주십시오.",
+    "evidence": ["업무 난이도와 선행조건을 고려한 자동 배정, 담당자별 진행률 공유, 원장 변경 시 재검토 기능을 통해 결산 업무의 누락과 중복을 줄일 수 있습니다."],
+    "if_wrong": ["시범 운영 중 업무 누락이나 배정 오류가 발생하거나 기존 방식보다 검토 시간이 증가하면 자동 배정을 중단하고 기존 업무분장 방식으로 복귀합니다."],
+    "dont": "AI가 회계처리의 적정성을 임의로 판단하거나 담당자의 검토 없이 결산을 확정하지 않습니다. 실제 회계자료를 공개 체험 환경에 등록하지 않습니다."
+  }
 }

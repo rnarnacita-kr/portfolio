@@ -8,7 +8,7 @@
     $("#owner").textContent = P.owner;
     $("#headline").textContent = P.headline;
     $("#intro").textContent = P.intro;
-    const slots = Array.from({ length: 8 }, (_, i) => P.cards.find(c => c.week === i + 1));
+    const slots = Array.from({ length: 9 }, (_, i) => P.cards.find(c => c.week === i + 1));
     $("#cards").innerHTML = slots.map((c, i) => c ? `
       <article class="card">
         ${c.img ? `<img src="${esc(c.img)}" alt="${esc(c.title)} 화면" loading="lazy">` : `<div class="noimg">${i + 1}주</div>`}
@@ -29,11 +29,13 @@
     if (p) {
       $("#proposal").hidden = false;
       $("#p-title").textContent = p.title;
+      $("#p-cause").textContent = p.cause;
       $("#p-ask").textContent = p.ask;
       $("#p-evidence").innerHTML = p.evidence.map(x => `<li>${esc(x)}</li>`).join("");
       $("#p-wrong").innerHTML = p.if_wrong.map(x => `<li>${esc(x)}</li>`).join("");
       $("#p-dont").textContent = p.dont;
     }
     document.body.dataset.ready = "1";
+    if (p && location.hash === "#proposal") $("#proposal").scrollIntoView();  // 주소로 바로 들어와도 제안으로 간다
   });
 })();
